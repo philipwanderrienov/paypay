@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Services/Admin-service/">
+    <Project Path="Services/Admin-service/admin.csproj" />
+  </Folder>
+  <Folder Name="/Services/Paypay-service/">
+    <Project Path="Services/Paypay-service/paypay.csproj" />
+  </Folder>
+</Solution>

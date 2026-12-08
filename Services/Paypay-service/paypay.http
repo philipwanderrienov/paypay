@@ -1,0 +1,6 @@
+@paypay_HostAddress = http://localhost:5130
+
+GET {{paypay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
